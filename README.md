@@ -1,41 +1,131 @@
-### Hi there 👋 I'm Alessio
-<h2> A Passionate AI programmer From Italy! </h2>
 
 <div align="center">
-  <br/>
-  <a href="https://github.com/monheritier/monheritier/blob/main/gifpmon.svg">
-    <img alt="Click to see the source" height="400" src="gifpmon.svg" width="800" />
-  </a>
-  <br/>
+
+# Hi, I'm Alessio 👋
+
+### Machine Learning Engineer · GeoAI · Healthcare AI
+
+*Building intelligent systems at the intersection of artificial intelligence, geospatial science and healthcare.*
+
+📍 Italy but Open to international opportunities
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-394F35?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alessio-lerede-6a9a75166/)
+[![GitHub](https://img.shields.io/badge/GitHub-394F35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/monheritier)
+[![Email](https://img.shields.io/badge/Email-394F35?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alessioleredework@gmail.com)
+
 </div>
 
-👨🏻‍💻 About Me 
-- 🔭 &nbsp; I’m currently learning Oracle and React for AI Development and Data processing.
-- 🤔 &nbsp; Exploring new technologies and developing Ai solutions and quick hacks.
-- 🎓 &nbsp; Bioengineering 
-- 💼 &nbsp; Data Engineer
-- 🌱 &nbsp; Enthusiast in Artificial Intelligence, in particular Deep Learning and Natural Language Processing tasks.
-- ✍️ &nbsp; Watching universe and trying out latest design trends as hobbies/side hustles.
-- 😴 &nbsp; A perfect nap can be the ultimate solution for any stress. 
+---
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=monheritier&theme=submarine-flowers&border_radius=5&fire=DD701B)](https://git.io/streak-stats)
+## About me
 
-<br>
+I'm a **Machine Learning Engineer at NTT DATA**, with a background in Biomedical Engineering for Neuroscience.
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=monheritier&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="lalit's Github Stats">
+I design and develop production-oriented AI systems, from data engineering and machine learning pipelines to geospatial intelligence and LLM-powered applications.
 
-</br>
+My interests lie in bridging research and real-world applications, particularly in:
 
+- 🧠 **Healthcare AI** — Clinical intelligence, interoperability, digital biomarkers and medical data.
+- 🌍 **GeoAI** — Spatial machine learning, environmental intelligence and urban analytics.
+- 🤖 **Applied AI** — LLMs, RAG, intelligent agents and production ML systems.
+- 🛰️ **Geospatial Engineering** — GIS automation, spatial databases and data quality.
+- 🔬 **Scientific Research** — Climate, public health and interdisciplinary AI.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=monheritier&layout=compact&text_color=daf7dc&bg_color=151515)](https://github.com/kumawatlalit912/github-readme-stats)
+I believe the most interesting problems emerge where different disciplines meet.
 
+---
 
-<h3> 🤝🏻 Connect with Me </h3>
+## 🛠️ My Tech Stack
 
-<p align="center">
-&nbsp; <a href="https://www.instagram.com/alessio_lerede/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/instagram-new.png" width="50" /></a>  
-&nbsp; <a href="https://www.linkedin.com/in/alessio-lerede-6a9a75166/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/linkedin.png" width="50" /></a>
-&nbsp; <a href="mailto:alessiolerede@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/gmail.png"  width="50" /></a>
-</p>
+**AI & Machine Learning**
 
-⭐️ From [monheritier](https://github.com/monheritier)
+![Python](https://img.shields.io/badge/Python-394F35?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-394F35?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-394F35?style=flat-square&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-394F35?style=flat-square&logo=langchain&logoColor=white)
+
+**GeoAI & Spatial Engineering**
+
+![QGIS](https://img.shields.io/badge/QGIS-66805B?style=flat-square&logo=qgis&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-66805B?style=flat-square&logo=postgresql&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-66805B?style=flat-square)
+
+**Infrastructure & Data**
+
+![Docker](https://img.shields.io/badge/Docker-506A55?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-506A55?style=flat-square&logo=kubernetes&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-506A55?style=flat-square&logo=postgresql&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-506A55?style=flat-square)
+
+**Healthcare Interoperability**
+
+`HL7 FHIR` · `openEHR` · `Clinical NLP` · `RAG`
+
+---
+
+## Featured Projects
+
+### EnviroStyle Studio
+**Cartographic design & geospatial data quality for QGIS**
+
+An open-source QGIS plugin combining automated cartographic styling, palette management, geometry validation and geospatial data quality tools.
+
+`Python` `PyQGIS` `GIS` `Data Quality`
+
+### Vienna — City in Motion
+**An urban mobility and accessibility atlas**
+
+Exploring urban mobility through spatial data integration, geographic analysis and cartographic storytelling.
+
+`GeoPandas` `OSM` `PostGIS` `Spatial Analysis`
+
+[Explore repository](https://github.com/monheritier/vienna-city-in-motion)
+
+### Urban Heat & Public Health
+**Connecting satellite observations, urban climate and health**
+
+Research exploring urban temperature patterns, nighttime heat exposure and heat-related mortality using Earth observation and spatial analysis.
+
+`Earth Observation` `Climate Analytics` `GeoAI` `Public Health`
+
+---
+
+## 🔬 Research Interests
+
+- AI for neuroscience and digital health
+- Digital biomarkers and clinical decision support
+- Earth observation and environmental epidemiology
+- Urban digital twins and spatial accessibility
+- Agentic AI and trustworthy machine learning
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=monheritier&theme=dark&hide_border=true&background=151B15&ring=8AAA7B&fire=C0D49E&currStreakLabel=C0D49E)
+
+</div>
+
+---
+
+## 🌌 Beyond the Code
+
+I'm also interested in philosophy, scientific communication, design and understanding our place in the universe.
+
+Author of *The Age of Artificial Ignorance*, a reflection on knowledge, uncertainty and artificial intelligence.
+
+And yes — I still believe a perfect nap can solve a surprising number of problems. 😴
+
+---
+
+<div align="center">
+
+### Let's build something meaningful.
+
+*AI should help us understand the world, not just automate it.*
+
+[LinkedIn](https://www.linkedin.com/in/alessio-lerede-6a9a75166/) · [Instagram](https://www.instagram.com/alessio_lerede/) · [GitHub](https://github.com/monheritier)
+
+</div>
