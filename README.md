@@ -25,11 +25,11 @@ I design and develop production-oriented AI systems, from data engineering and m
 
 My interests lie in bridging research and real-world applications, particularly in:
 
-- 🧠 **Healthcare AI** — Clinical intelligence, interoperability, digital biomarkers and medical data.
-- 🌍 **GeoAI** — Spatial machine learning, environmental intelligence and urban analytics.
-- 🤖 **Applied AI** — LLMs, RAG, intelligent agents and production ML systems.
-- 🛰️ **Geospatial Engineering** — GIS automation, spatial databases and data quality.
-- 🔬 **Scientific Research** — Climate, public health and interdisciplinary AI.
+- 🧠 **Healthcare AI**: Clinical intelligence, interoperability, digital biomarkers and medical data.
+- 🌍 **GeoAI**: Spatial machine learning, environmental intelligence and urban analytics.
+- 🤖 **Applied AI**: LLMs, RAG, intelligent agents and production ML systems.
+- 🛰️ **Geospatial Engineering**: GIS automation, spatial databases and data quality.
+- 🔬 **Scientific Research**: Climate, public health and interdisciplinary AI.
 
 I believe the most interesting problems emerge where different disciplines meet.
 
