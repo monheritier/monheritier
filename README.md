@@ -96,14 +96,14 @@ Research investigating urban temperature patterns, nighttime heat exposure and h
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=monheritier&amp;theme=github_dark&amp;bg_color=151B15&amp;title_color=C0D49E&amp;text_color=DCE8D5&amp;border_color=394F35&amp;icon_color=8AAA7B&amp;chart_color=8AAA7B&amp;animation=draw" width="100%" alt="GitHub Profile Details"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=monheritier&amp;theme=default&amp;bg_color=E2EDD6&amp;title_color=3C5532&amp;text_color=30452B&amp;border_color=ABC49B&amp;icon_color=75945D&amp;chart_color=8EAD73&amp;hide_logo=true" width="270" alt="GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=monheritier&amp;theme=default&amp;bg_color=E2EDD6&amp;title_color=3C5532&amp;text_color=30452B&amp;border_color=ABC49B&amp;icon_color=75945D&amp;chart_color=8EAD73" width="270" alt="Top Languages"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=monheritier&amp;theme=github_dark&amp;bg_color=151B15&amp;title_color=C0D49E&amp;text_color=DCE8D5&amp;border_color=394F35&amp;icon_color=8AAA7B&amp;chart_color=8AAA7B&amp;animation=rise" width="49%" alt="Repositories by Language"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=monheritier&amp;theme=github_dark&amp;bg_color=151B15&amp;title_color=C0D49E&amp;text_color=DCE8D5&amp;border_color=394F35&amp;icon_color=8AAA7B&amp;chart_color=8AAA7B&amp;animation=rise" width="49%" alt="GitHub Statistics"/>
+<p>
+<img src="https://streak-stats.demolab.com?user=monheritier&amp;theme=default&amp;hide_border=true&amp;background=E2EDD6&amp;ring=75945D&amp;fire=8EAD73&amp;stroke=ABC49B&amp;currStreakNum=3C5532&amp;sideNums=3C5532&amp;currStreakLabel=75945D&amp;sideLabels=3C5532&amp;dates=607257&amp;card_width=420&amp;card_height=175" width="420" alt="GitHub Streak"/>
+</p>
 
 </div>
-
-## 🌌 Beyond the Code
 
 I'm interested in philosophy, scientific communication, design and understanding our place in the universe.
 
