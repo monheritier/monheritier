@@ -103,7 +103,7 @@ Research on urban temperature patterns, nighttime heat exposure and heat-related
 
 ## 🔬 Research Interests
 
-AI for neuroscience and digital health · Digital biomarkers and clinical decision support · Earth observation and environmental epidemiology · Urban digital twins and spatial accessibility · Trustworthy and agentic AI
+AI for neuroscience and digital health, Digital biomarkers and clinical decision support, Earth observation and environmental epidemiology, Urban digital twins and spatial accessibility, Trustworthy and agentic AI
 
 ## 📊 GitHub Insights
 
